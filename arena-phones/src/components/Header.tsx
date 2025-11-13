@@ -1,34 +1,38 @@
-import React from 'react'
-import { FaTiktok } from 'react-icons/fa'
+import React from 'react';
 
-export default function Header(){
+export default function Header() {
   return (
-    <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b">
-      <div className="max-w-5xl mx-auto flex items-center justify-between px-4 py-3">
+    <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b shadow-sm">
+      <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+        {/* Logo & branding */}
         <div className="flex items-center gap-3">
-          <div className="h-10 w-10 rounded-md bg-brand flex items-center justify-center text-white font-bold">AP</div>
-          <div>
-            <div className="text-lg font-semibold">Arena Phones</div>
-            <div className="text-xs text-gray-500">Original 100% • Repairs & Sales</div>
+          {/* Logo: gradient background, rounded, subtle shadow */}
+          <div className="h-12 w-12 rounded-md bg-gradient-to-tr from-red-600 to-pink-500 flex items-center justify-center text-white font-bold text-lg shadow-md">
+            AP
+          </div>
+          <div className="leading-tight">
+            <div className="text-lg font-semibold text-gray-900">Arena Phones</div>
+            <div className="text-xs text-gray-500">Your Authentic Mobile Phone Store</div>
           </div>
         </div>
 
-        <nav className="hidden md:flex gap-4 items-center text-sm">
-          <a href="#services" className="hover:underline">Services</a>
-          <a href="#products" className="hover:underline">Products</a>
-          <a href="#tiktok" className="hover:underline">TikTok</a>
-          <a href="#contact" className="hover:underline">Contact</a>
-<a
-  href="https://www.tiktok.com/@arenaphonestore"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="flex items-center gap-1 px-3 py-1 rounded-md bg-black text-white"
->
-  <FaTiktok /> Follow
-</a>
-
+        {/* Navigation */}
+        <nav className="hidden md:flex gap-6 items-center text-sm font-medium text-gray-700">
+          <a href="#services" className="hover:text-red-600 transition-colors">Services</a>
+          <a href="#products" className="hover:text-red-600 transition-colors">Products</a>
+          <a href="#promotions" className="hover:text-red-600 transition-colors">Deals</a>
+          <a href="#tiktok" className="hover:text-red-600 transition-colors">TikTok</a>
+          <a href="#contact" className="hover:text-red-600 transition-colors">Contact</a>
+          <a
+            href="https://www.tiktok.com/@arenaphonestore"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-4 px-4 py-2 rounded-md bg-red-600 text-white text-sm font-semibold shadow hover:bg-red-700 transition"
+          >
+            Follow @arenaphonestore
+          </a>
         </nav>
       </div>
     </header>
-  )
+  );
 }
